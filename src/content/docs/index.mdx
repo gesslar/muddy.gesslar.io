@@ -1,0 +1,74 @@
+---
+title: muddy
+description: A Node.js command-line tool that builds Mudlet packages from a muddler-style project, with watch mode, unpacking, version management, and package signing.
+template: splash
+hero:
+  tagline: The red-headed stepchild of muddler. Build Mudlet packages from the command line, in JavaScript.
+  image:
+    alt: muddy logo
+    file: ../../assets/muddy-512.png
+  actions:
+    - text: Get Started
+      link: /start/installation/
+      icon: right-arrow
+      variant: primary
+    - text: View on GitHub
+      link: https://github.com/gesslar/muddy
+      icon: external
+      variant: minimal
+---
+
+import {Card, CardGrid, LinkCard} from "@astrojs/starlight/components"
+
+## What is muddy?
+
+muddy turns a folder of Lua files, and the small JSON files that describe
+them, into a Mudlet package (`.mpackage`) you can install and share. You write
+your scripts, aliases, and triggers in your own editor, keep them in git, and
+let muddy pack them up.
+
+It follows [muddler](https://github.com/demonnic/muddler)'s project format:
+the same layout and the same JSON files, with a different command to type. A
+few settings behave differently, and [muddy and muddler](/format/muddler/)
+lists them.
+
+```shell
+npx @gesslar/muddy --help
+```
+
+<CardGrid stagger>
+  <Card title="Works like muddler" icon="puzzle">
+    Point it at a directory with an `mfile` and a `src/` and it builds
+    `build/<package>.mpackage`.
+  </Card>
+  <Card title="Watch mode" icon="rocket">
+    Build once, then rebuild whenever a file in `src/` or your `mfile`
+    changes.
+  </Card>
+  <Card title="Unpack" icon="random">
+    Hand it a built `.mpackage` and it explodes it back into an editable
+    project.
+  </Card>
+  <Card title="Sign and verify" icon="approve-check">
+    Sign the package with an SSH key, and check who signed one you
+    downloaded.
+  </Card>
+  <Card title="Version management" icon="setting">
+    Bump, print, or set the version in your `mfile`, with no git
+    requirements.
+  </Card>
+  <Card title="Add modules" icon="add-document">
+    Scaffold a new alias, button, key, script, timer, or trigger from the command
+    line.
+  </Card>
+</CardGrid>
+
+## Next steps
+
+<CardGrid>
+  <LinkCard title="Installation" href="/start/installation/" description="Run it with npx, or install it as a dependency." />
+  <LinkCard title="Quick Start" href="/start/quick-start/" description="Generate a project and build your first package." />
+  <LinkCard title="Project Layout" href="/format/layout/" description="How a project is put together, and every setting for each kind of item." />
+  <LinkCard title="Sign a Package" href="/signing/sign/" description="Sign what you build with an SSH key you already have." />
+  <LinkCard title="Command Line" href="/reference/cli/" description="Every command and option." />
+</CardGrid>
