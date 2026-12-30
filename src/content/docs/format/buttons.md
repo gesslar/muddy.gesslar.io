@@ -36,10 +36,6 @@ echo("Healing!\n")
 
 A button can do both. The command is sent first, then the code runs.
 
-:::note
-Buttons are new after muddy 3.5.1.
-:::
-
 ## Settings for a button
 
 | Setting | What it does | Default |
@@ -224,6 +220,18 @@ Two more things come from older packages and from muddler:
 muddy . --add button --name "Heal"
 ```
 
-This adds the button to the first toolbar in `src/buttons/buttons.json`. If
-the project has no toolbar yet, muddy makes one named `Toolbar`. See
+This puts the button on the project's first toolbar:
+
+- A toolbar listed in `src/buttons/buttons.json` comes first.
+- With none there, it is the first directory under `src/buttons/` that has a
+  `buttons.json`, going by name. The button and its `.lua` file go into that
+  directory.
+- If the project has no toolbar yet, muddy makes one named `Toolbar` in
+  `src/buttons/buttons.json`.
+
+A toolbar can have its settings in `src/buttons/buttons.json` and its buttons
+in [a directory of its name](#giving-a-directorys-toolbar-its-settings). The
+new button goes into that directory, with the others.
+
+muddy turns down a name the toolbar already has. See
 [Add Modules](/guides/add-modules/).

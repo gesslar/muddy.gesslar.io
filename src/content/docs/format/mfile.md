@@ -98,11 +98,6 @@ library.
 If `dependencies` is something else, such as a number or a list of objects,
 muddy warns you and builds the package without it.
 
-:::note
-muddy 3.5.1 and earlier accepted `dependencies` and left it out of the
-package.
-:::
-
 ## Changing the version
 
 You can edit `version` by hand, or let muddy do it:

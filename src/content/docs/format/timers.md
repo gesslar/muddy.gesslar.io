@@ -89,11 +89,6 @@ write an hour and a half as `"hours": 1, "minutes": 30`.
   such as `"00:00:75.000"`, fails the build. Mudlet would read it as no time
   at all.
 
-:::note
-muddy 3.5.1 and earlier read only `time`. A timer written in parts was built
-with a time of zero, and a `time` past its limit built as written.
-:::
-
 ## Folders of timers
 
 A timer folder groups timers. Mudlet does not fire a folder's own `time`,

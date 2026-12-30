@@ -14,8 +14,8 @@ npx @gesslar/muddy --generate
 
 muddy asks a few questions: a project name, a starting version, an author, and
 a one-line description. Then it asks which kinds of example items you want
-(scripts, aliases, triggers, keybindings, timers) and whether you want a
-`.gitignore`. Press Enter to take the default shown in `[brackets]`.
+(scripts, aliases, triggers, keybindings, timers, buttons) and whether you
+want a `.gitignore`. Press Enter to take the default shown in `[brackets]`.
 
 It creates a folder named after the project. With example scripts and aliases,
 it looks like this:

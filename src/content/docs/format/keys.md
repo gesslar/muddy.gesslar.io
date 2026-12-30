@@ -122,11 +122,6 @@ with a modifier it can't, comes back with `keys` and `keyModifier`.
 - If you give both, `keyCode` replaces the key from `keys`, and `keyModifier`
   replaces its modifiers.
 
-:::note
-`keyCode`, `keyModifier`, `ctl`, and the short lock-key names `caps`, `num`,
-and `scroll` are new after muddy 3.5.1.
-:::
-
 ## Folders of keybindings
 
 A keybinding folder groups keybindings. Mudlet does not fire a folder's own

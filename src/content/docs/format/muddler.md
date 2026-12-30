@@ -73,27 +73,3 @@ them if you are moving a project from muddler.
 | `buttonColor` on a button | Writes it into the package | Leaves it out. Mudlet no longer reads it either way. |
 | `buttonFillerOffset` on a toolbar | Not written | Written |
 | `dependencies` as a list | Takes the comma-separated form only | Works the same as the comma-separated form |
-
-## If you are on muddy 3.5.1 or earlier
-
-Older versions of muddy built these differently from muddler. All of them now
-match.
-
-| In your project | muddy 3.5.1 and earlier |
-| --------------- | ----------------------- |
-| A timer with `hours`, `minutes`, `seconds`, or `milliseconds` | Ignored them, leaving a time of zero, which Mudlet won't run |
-| A colour pattern such as `"2,0"` | Wrote it as typed, which Mudlet can't use |
-| A pattern with no `type` | The build failed |
-| A `prompt` pattern with no `pattern` | The build failed |
-| `highlight` with no colours | Black on black |
-| `dependencies` in the `mfile` | Left out of the package |
-| Key names `caps`, `num`, `scroll`, and the modifier `ctl` | Not recognised |
-| `keyCode` and `keyModifier` on a keybinding | Ignored |
-| Buttons in `src/buttons/` | Not read |
-
-Two more fixes since 3.5.1 are muddy's own:
-
-- A trigger made with `--add trigger` failed the build, because its two
-  highlight colours start out empty. An empty colour now takes the default.
-- A `time` past `23:59:59.999` built as written, and Mudlet never ran the
-  timer. It now fails the build.

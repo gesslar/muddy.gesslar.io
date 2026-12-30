@@ -89,6 +89,13 @@ The README changes the script prints are often the best starting text, since
 muddy's README documents each feature as it lands. Write them in the site's
 voice.
 
+A page says what muddy does now. When a release changes something, rewrite the
+page so it describes muddy as it is, the way it would read if muddy had always
+worked that way. Which version brought a feature in, and what older versions
+did, is history, and its one home is the Changelog entry. A reader on the
+Timers page learns how to write a timer; a reader who wants to know what
+changed in 3.6.0 opens the Changelog.
+
 | The release changed | Update |
 | --- | --- |
 | A command, argument, or option | `reference/cli.md`, always, and the guide for that feature |

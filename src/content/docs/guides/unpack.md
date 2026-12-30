@@ -28,6 +28,13 @@ to one side of them when you rebuild. To hold a folder in place, move it into
 the JSON as a `children` folder. [Order](/format/layout/#order) explains the
 rule.
 
+Buttons come back too, in `src/buttons/`. Unpack keeps only the settings that
+differ from what Mudlet assumes, with words in place of Mudlet's numbers, so a
+plain button is little more than its name and its command. A toolbar with
+settings of its own is written as an entry in `src/buttons/buttons.json`, with
+its buttons in a directory of the same name. See
+[Buttons](/format/buttons/#giving-a-directorys-toolbar-its-settings).
+
 Two conveniences come along for the ride:
 
 - **A ready-to-go helper.** By default, unpack drops a

@@ -7,6 +7,42 @@ What changed in each release of muddy, newest first. This page sticks to what
 you'd notice when using it. For everything else, dependency updates included,
 see the [releases on GitHub](https://github.com/gesslar/muddy/releases).
 
+## 3.6.0
+
+_December 30, 2026_
+
+Buttons, and a project written for muddler now builds into what Mudlet
+expects.
+
+- Buttons build from `src/buttons/buttons.json`. A folder at the top is a
+  toolbar, a folder inside one is a menu, and anything else is a button.
+  Settings such as `location` take a word, like `"left"`, or Mudlet's number,
+  and muddler's short names `pushdown`, `flat`, and `customLayout` work too.
+  See [Buttons](/format/buttons/).
+- `--add button` puts a new button on the project's first toolbar, and makes a
+  toolbar if there is none. `muddy unpack` writes a package's buttons back
+  out, where it used to drop them. `--generate` asks whether you want example
+  buttons, so anything that pipes answers into it needs one more line.
+- Timers read `hours`, `minutes`, `seconds`, and `milliseconds`. They were
+  ignored before, which left a timer Mudlet wouldn't run. A part out of range,
+  or a `time` past `23:59:59.999`, now fails the build. See
+  [Timers](/format/timers/#writing-the-time).
+- Colour patterns written as `"2,0"` are turned into the form Mudlet matches,
+  with `IGNORE` and `DEFAULT` for either side. A pattern with no `type` is a
+  `substring`, and a `prompt` pattern needs no `pattern`. See
+  [Triggers](/format/triggers/#colour-patterns).
+- Keybindings take `keyCode` and `keyModifier` for a key with no name, the
+  modifier `ctl`, and the lock keys as `caps`, `num`, and `scroll`. See
+  [Keybindings](/format/keys/#keys-with-no-name).
+- `dependencies` in the `mfile` is written into the package, as names with
+  commas between them or as a list, and unpack writes it back. See
+  [The mfile](/format/mfile/#dependencies).
+- Smaller fixes: a `highlight` with no colours is red on yellow, Mudlet's own
+  default, where it was black on black. A trigger made with `--add trigger`
+  builds. Packages exported from Mudlet unpack and rebuild cleanly: a colour
+  pattern such as `FG6BG2` comes back as `"2,0"`, and the `-1` key codes that
+  older versions of Mudlet wrote come back as unbound keys.
+
 ## 3.5.1
 
 _December 30, 2026_

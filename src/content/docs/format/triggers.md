@@ -132,12 +132,6 @@ match anything in Mudlet:
   examples. The text goes into the package as you typed it.
 - **Both sides are `IGNORE`.** Mudlet needs at least one colour to look for.
 
-:::note
-muddy 3.5.1 and earlier did not convert the short form. `"2,0"` went into the
-package as typed, and Mudlet reported that the trigger had no colours to
-match.
-:::
-
 ## Highlights
 
 Set `highlight` and the two colours:
@@ -157,8 +151,7 @@ Set `highlight` and the two colours:
 ```
 
 A colour you leave out, or leave empty as `""`, takes Mudlet's own default:
-red text (`#ff0000`), on a yellow background (`#ffff00`). In muddy 3.5.1 and
-earlier both defaults were black, and an empty colour failed the build.
+red text (`#ff0000`), on a yellow background (`#ffff00`).
 
 Colours are `#rrggbb`, or `transparent`. Anything else, such as `"red"` or
 `"#f00"`, fails the build.
