@@ -7,6 +7,14 @@ What changed in each release of muddy, newest first. This page sticks to what
 you'd notice when using it. For everything else, dependency updates included,
 see the [releases on GitHub](https://github.com/gesslar/muddy/releases).
 
+## 3.6.1
+
+_December 30, 2026_
+
+The `README.md` that `--generate` writes into a new project now links to
+[this site](/format/layout/) for how to describe your items in JSON, where it
+used to send you to muddler's wiki. Nothing changes in how muddy builds.
+
 ## 3.6.0
 
 _December 30, 2026_
