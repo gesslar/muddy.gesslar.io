@@ -15,6 +15,7 @@ export default defineConfig({
         alt: "muddy",
       },
       favicon: "/favicon.svg",
+      customCss: ["./src/styles/custom.css"],
       head: [
         // Fallback favicon for browsers that don't support SVG icons.
         {

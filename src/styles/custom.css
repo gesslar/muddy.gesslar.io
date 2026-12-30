@@ -1,0 +1,41 @@
+/*
+  The Mud theme: Starlight's accent and grey scales, redrawn from the browns
+  of the muddy logo (#dcb088, #743800, #502701).
+
+  Starlight names its scale from the dark theme's point of view. "white" is
+  the strongest text colour and "black" the page background, and the light
+  theme turns the whole scale over.
+*/
+
+/* Dark */
+:root {
+  --sl-color-accent-low: #3a2512;
+  --sl-color-accent: #a8692f;
+  --sl-color-accent-high: #dcb088;
+
+  --sl-color-white: #fbf3e8;
+  --sl-color-gray-1: #efe3d3;
+  --sl-color-gray-2: #cdbba6;
+  --sl-color-gray-3: #a8937d;
+  --sl-color-gray-4: #6b5a4a;
+  --sl-color-gray-5: #3b3028;
+  --sl-color-gray-6: #271f19;
+  --sl-color-black: #1a1410;
+}
+
+/* Light */
+:root[data-theme='light'] {
+  --sl-color-accent-low: #f0dcc4;
+  --sl-color-accent: #743800;
+  --sl-color-accent-high: #502701;
+
+  --sl-color-white: #1f160f;
+  --sl-color-gray-1: #2b2019;
+  --sl-color-gray-2: #3f3228;
+  --sl-color-gray-3: #5f4f41;
+  --sl-color-gray-4: #7d6a58;
+  --sl-color-gray-5: #c9b9a6;
+  --sl-color-gray-6: #ece1d3;
+  --sl-color-gray-7: #f5ede2;
+  --sl-color-black: #faf6f0;
+}
