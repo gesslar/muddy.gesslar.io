@@ -40,4 +40,4 @@ the corresponding Markdown file under `src/content/docs/`.
 ## License
 
 Documentation content follows the same terms as muddy
-([0BSD](https://github.com/gesslar/muddy/blob/main/LICENSE.txt)).
+([0BSD](LICENSE.txt)).
