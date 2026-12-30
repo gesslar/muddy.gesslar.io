@@ -22,10 +22,11 @@ load-order within each list, folders, resources, and metadata all come back —
 including pattern types, key chords, trigger highlights, and event handlers.
 Edit and rebuild like any muddy project.
 
-Most folders come back as directories. A folder that sat between items in the
-package comes back as a `children` entry in the JSON instead, because that is
-the form that keeps its place when you rebuild. [Order](/format/layout/#order)
-explains the rule.
+Folders come back as directories, as they do from DeMuddler. Directories
+build as a block, so a folder that sat between two items in the package moves
+to one side of them when you rebuild. To hold a folder in place, move it into
+the JSON as a `children` folder. [Order](/format/layout/#order) explains the
+rule.
 
 Two conveniences come along for the ride:
 

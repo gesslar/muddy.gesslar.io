@@ -91,11 +91,9 @@ match.
 | `keyCode` and `keyModifier` on a keybinding | Ignored |
 | Buttons in `src/buttons/` | Not read |
 
-Three more fixes since 3.5.1 are muddy's own:
+Two more fixes since 3.5.1 are muddy's own:
 
 - A trigger made with `--add trigger` failed the build, because its two
   highlight colours start out empty. An empty colour now takes the default.
 - A `time` past `23:59:59.999` built as written, and Mudlet never ran the
   timer. It now fails the build.
-- [Unpack](/guides/unpack/) moved a folder that sat between two items. The
-  folder now keeps its place.
