@@ -7,6 +7,14 @@ What changed in each release of muddy, newest first. This page sticks to what
 you'd notice when using it. For everything else, dependency updates included,
 see the [releases on GitHub](https://github.com/gesslar/muddy/releases).
 
+## 3.5.1
+
+_December 30, 2026_
+
+A dependency update and README tidying: the command for installing muddy as a
+dev dependency now reads `npm i -D @gesslar/muddy`. Nothing changes in how
+muddy works.
+
 ## 3.5.0
 
 _December 30, 2026_
